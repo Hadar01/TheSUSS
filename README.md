@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">TheSUS</h1>
+  <h1 align="center">TheSUSS</h1>
   <p align="center">Two Claude Code skills that make dev life less boring.</p>
   <p align="center">
     <a href="#sus--find-the-imposters">/sus</a> &bull;

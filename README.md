@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">TheSUS</h1>
+  <h1 align="center">TheSUSS</h1>
   <p align="center">Two Claude Code skills that make dev life less boring.</p>
   <p align="center">
     <a href="#sus--find-the-imposters">/sus</a> &bull;
@@ -136,7 +136,7 @@ Output as `--format=markdown` (default), `slack`, `tweet`, or `html`.
 **Global (all projects):**
 ```bash
 # One-liner
-git clone https://github.com/Hadar01/TheSUS.git /tmp/thesus && \
+git clone https://github.com/Hadar01/TheSUSS.git /tmp/thesus && \
   mkdir -p ~/.claude/skills && \
   cp -r /tmp/thesus/.claude/skills/sus ~/.claude/skills/ && \
   cp -r /tmp/thesus/.claude/skills/changelog ~/.claude/skills/ && \

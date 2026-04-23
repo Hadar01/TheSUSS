@@ -1,6 +1,19 @@
 <p align="center">
-  <h1 align="center">TheSUS</h1>
+  <h1 align="center">TheSUSS</h1>
   <p align="center">Two Claude Code skills that make dev life less boring.</p>
+  <p align="center">
+    <a href="https://github.com/Hadar01/TheSUSS/blob/main/LICENSE">
+      <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" />
+    </a>
+    <a href="https://github.com/Hadar01/TheSUSS/stargazers">
+      <img src="https://img.shields.io/github/stars/Hadar01/TheSUSS?style=social" alt="GitHub Stars" />
+    </a>
+    <a href="https://github.com/Hadar01/TheSUSS/forks">
+      <img src="https://img.shields.io/github/forks/Hadar01/TheSUSS?style=social" alt="GitHub Forks" />
+    </a>
+    <img src="https://img.shields.io/badge/Claude-Code_Skills-blueviolet?logo=anthropic" alt="Claude Code Skills" />
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" />
+  </p>
   <p align="center">
     <a href="#sus--find-the-imposters">/sus</a> &bull;
     <a href="#changelog--release-notes-people-actually-read">/changelog</a> &bull;
@@ -60,7 +73,7 @@ VERDICT: Remove the flag. Delete the old code path. Move on.
 ### What it catches
 
 | Category | What it finds |
-|----------|--------------|
+|----------|--------------| 
 | **The Liar** | Functions that don't do what their name says |
 | **The Empty Suit** | Tests that test nothing |
 | **The Ghost** | Dead code, stale feature flags, ancient TODOs |
@@ -136,7 +149,7 @@ Output as `--format=markdown` (default), `slack`, `tweet`, or `html`.
 **Global (all projects):**
 ```bash
 # One-liner
-git clone https://github.com/Hadar01/TheSUS.git /tmp/thesus && \
+git clone https://github.com/Hadar01/TheSUSS.git /tmp/thesus && \
   mkdir -p ~/.claude/skills && \
   cp -r /tmp/thesus/.claude/skills/sus ~/.claude/skills/ && \
   cp -r /tmp/thesus/.claude/skills/changelog ~/.claude/skills/ && \
